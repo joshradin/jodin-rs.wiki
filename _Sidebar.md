@@ -1,3 +1,0 @@
-- [Home](wiki)
-  - [Implementation Details](wiki/Implementation-Details)
-  - Syntax
