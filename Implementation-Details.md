@@ -4,4 +4,4 @@ This page has information about how certain aspects of jodin are implemented
 
 ## Incremental Compilation
 
-Click [here](wiki/Incremental-Compilation) for implementation details on incremental compilation
+Click [here](Incremental-Compilation) for implementation details on incremental compilation
