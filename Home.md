@@ -2,7 +2,7 @@ Welcome to the jodin-rs wiki!
 
 # Links
 
-* [Implementation Details](Implementation-Details.md)
+* [Implementation Details](wiki/Implementation-Details)
 * Syntax
 
 
