@@ -1,3 +1,3 @@
-- Home
-  - Implementation Details
+- [Home](wiki)
+  - [Implementation Details](wiki/Implementation-Details)
   - Syntax
