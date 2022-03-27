@@ -1,0 +1,1 @@
+Incremental Compilation allows for single files to be compiled.
